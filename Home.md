@@ -1,3 +1,4 @@
+Key features:
 * **Clean and unique design**
 * Google fonts support
 * FontAwesome support
